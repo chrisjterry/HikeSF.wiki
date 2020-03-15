@@ -1,0 +1,8 @@
+- [ ] User authentication: sign up, sign in log out
+- [ ] Ability to create and review hiking trails
+- [ ] Interactive map display via Google Maps API
+- [ ] Real-time trail stats via National Weather Service API and other APIs
+- [ ] Image hosting via AWS
+- [ ] Internal search engine
+- [ ] Dynamic design for both desktop and mobile
+- [ ] Hiking trail metasearch (bonus)
