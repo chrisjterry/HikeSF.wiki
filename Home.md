@@ -2,4 +2,4 @@ Welcome to the HikeSF wiki!
 
 # HikeSF Design Docs
 
-* [SampleText](deadlinnk)
+* [Background and Overview](https://github.com/chrisjterry/HikeSF/wiki/Background-and-Overview)
