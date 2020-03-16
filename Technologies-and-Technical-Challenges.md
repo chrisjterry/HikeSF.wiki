@@ -5,8 +5,7 @@ HikeSF's reliance on the network effect and therefore the need to rapidly grow t
 MongoDB is a NoSQL database program that affords clients a fast, reliable, and most importantly highly scalable document-oriented database configuration. Express is an open-source framework for the Node.js runtime environment that has become the de facto backend JavaScript framework due to its robust features and high performance.
 
 Technical Challenges:
-Collecting data from OpenWeather, Google Maps, and other API and storing in database. Gathering real-time (and
-weekly?) weather forecast for any location selected from Google Maps. 
+Collecting data from OpenWeather, Google Maps, and other API and storing in database. Gathering real-time (we may only pull this information periodically at scale) weather forecast for any location selected from Google Maps. 
 
 #### Frontend: React / Redux
 
