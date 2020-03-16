@@ -6,4 +6,4 @@ MongoDB is a NoSQL database program that affords clients a fast, reliable, and m
 
 #### Frontend: React / Redux
 
-The React JavaScript frontend library provides ease-of-use in building the interface of our application will allow our team to quickly respond to changes in customer demand and sentiment. The Redux library for managing application state compliments React and amplifies our teams ability to quickly build new pages and features. 
+The React JavaScript frontend library provides ease-of-use in building the interface of our application and will allow our team to quickly respond to changes in customer demand and sentiment. The Redux library for managing application state compliments React and amplifies our team's ability to quickly build new pages and features. 
